@@ -1,0 +1,29 @@
+# Documentação local de apoio ao desenvolvimento assistido por IA
+GLOSSARY.md
+
+# Configuração local e evidências de execução do simulador
+# simulator/
+
+# Ambiente e artefatos Python / uv / Ruff
+.venv/
+simulator/.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ruff_cache/
+dist/
+build/
+
+# Artefatos de firmware embarcado (Fase 3+)
+.pio/
+firmware/.pio/
+firmware/.vscode/
+firmware/include/config_local.h
+
+# Temporários de IDE e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

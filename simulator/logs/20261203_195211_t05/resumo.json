@@ -1,0 +1,87 @@
+{
+  "codigo": "T-05",
+  "titulo": "Reset local de bloqueio",
+  "veredito": "PASS",
+  "inicio_iso": "2026-12-03T19:52:08.284-03:00",
+  "fim_iso": "2026-12-03T19:52:11.090-03:00",
+  "configuracao": {
+    "rede": {
+      "ip_destino": "192.168.100.50",
+      "usar_broadcast_tx": false,
+      "porta_tx": 5006,
+      "ip_escuta": "0.0.0.0",
+      "porta_rx": 5002
+    },
+    "dispositivo": {
+      "id_mu": "MU-01",
+      "id_chave": "CH-01",
+      "id_mu_estranho": "MU-02",
+      "id_chave_estranho": "CH-02"
+    },
+    "protocolo": {
+      "tipo_trip": "TRIP",
+      "origem_m3": "MODULO3",
+      "funcao_protecao": 50,
+      "fases_padrao": [
+        "A"
+      ],
+      "corrente_falta_a": 15.4
+    },
+    "temporizacao": {
+      "intervalo_rajada_ms": 1.0,
+      "pacotes_rajada_trip_inicio": 5,
+      "pacotes_rajada_trip_fim": 1,
+      "reenvios_m3_max": 3,
+      "intervalo_reenvio_m3_ms": 100.0,
+      "timeout_ack_ms": 250.0,
+      "limite_ack_ms": 10.0,
+      "heartbeat_nominal_ms": 1000.0,
+      "heartbeat_tolerancia_ms": 20.0
+    },
+    "ensaios": {
+      "t01_resets": 5,
+      "t01_duracao_heartbeat_s": 15.0,
+      "t02_ciclos_alternados": 20,
+      "t02_reenvios_duplicados": 10,
+      "t04_tentativas_fechar": 10,
+      "t04_tentativas_abrir": 5,
+      "t06_pacotes_invalidos": 1000,
+      "t06_intervalo_checagem_valida": 100,
+      "t06_pausa_entre_pacotes_ms": 2.0,
+      "t07_duracao_monitor_s": 60.0,
+      "t08_ciclos": 1000,
+      "t08_pausa_entre_ciclos_ms": 20.0,
+      "t08_supervisao_s": 600.0,
+      "t09_disparos": 50,
+      "t09_pausa_entre_disparos_ms": 200.0
+    },
+    "diretorio_logs": "C:\\Users\\lfeikb\\Desktop\\ufu-2026.2\\sctr\\Trabalho final\\Src\\simulator\\logs",
+    "arquivo_origem": "C:\\Users\\lfeikb\\Desktop\\ufu-2026.2\\sctr\\Trabalho final\\Src\\simulator\\config.local.json"
+  },
+  "criterios": [
+    {
+      "nome": "Entrada em BLOQUEADA_TRIP",
+      "esperado": "bloqueadaTrip=true",
+      "observado": "OK",
+      "aprovado": true
+    },
+    {
+      "nome": "Saída segura via Reset local para ABERTA (T12)",
+      "esperado": "ABERTA + bloqueadaTrip=false sem fechar relé",
+      "observado": "OK",
+      "aprovado": true
+    },
+    {
+      "nome": "Religamento manual funcional após Reset local",
+      "esperado": "FECHADA confirmada via M3",
+      "observado": "OK",
+      "aprovado": true
+    }
+  ],
+  "estatisticas_ms": {},
+  "contadores": {},
+  "observacoes": [
+    "Repita o procedimento para o comando serial e toques de ruído (< 50 ms) na bancada."
+  ],
+  "total_amostras": 1
+}

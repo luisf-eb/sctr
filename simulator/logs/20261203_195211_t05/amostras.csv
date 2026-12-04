@@ -1,0 +1,2 @@
+timestamp_iso,ensaio,categoria,enviado,id_correlacao,estado_recebido,bloqueada_trip,rtt_udp_est_chave_ms,delta_batimento_ms,intervalo_rajada_ms,tentativas,resultado,observacao
+2026-12-03T19:52:10.061-03:00,T-05,RESET_LOCAL,botao_ou_serial,1,ABERTA,false,,,,,PASS,

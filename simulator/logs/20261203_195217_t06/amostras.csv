@@ -1,0 +1,51 @@
+timestamp_iso,ensaio,categoria,enviado,id_correlacao,estado_recebido,bloqueada_trip,rtt_udp_est_chave_ms,delta_batimento_ms,intervalo_rajada_ms,tentativas,resultado,observacao
+2026-12-03T19:52:15.351-03:00,T-06,INVALIDO:json_truncado,37 bytes,,,,,,,,SENT,pacote 1/1000
+2026-12-03T19:52:15.353-03:00,T-06,INVALIDO:utf8_invalido,18 bytes,,,,,,,,SENT,pacote 2/1000
+2026-12-03T19:52:15.355-03:00,T-06,INVALIDO:payload_acima_512b,725 bytes,,,,,,,,SENT,pacote 3/1000
+2026-12-03T19:52:15.357-03:00,T-06,INVALIDO:campos_ausentes_trip,30 bytes,,,,,,,,SENT,pacote 4/1000
+2026-12-03T19:52:15.359-03:00,T-06,INVALIDO:campos_ausentes_cmd,38 bytes,,,,,,,,SENT,pacote 5/1000
+2026-12-03T19:52:15.361-03:00,T-06,INVALIDO:tipos_errados,57 bytes,,,,,,,,SENT,pacote 6/1000
+2026-12-03T19:52:15.363-03:00,T-06,INVALIDO:acao_desconhecida,111 bytes,,,,,,,,SENT,pacote 7/1000
+2026-12-03T19:52:15.365-03:00,T-06,INVALIDO:tipo_desconhecido,41 bytes,,,,,,,,SENT,pacote 8/1000
+2026-12-03T19:52:15.367-03:00,T-06,INVALIDO:trip_outra_mu,122 bytes,,,,,,,,SENT,pacote 9/1000
+2026-12-03T19:52:15.369-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 10/1000
+2026-12-03T19:52:15.371-03:00,T-06,INVALIDO:json_truncado,37 bytes,,,,,,,,SENT,pacote 11/1000
+2026-12-03T19:52:15.373-03:00,T-06,INVALIDO:utf8_invalido,18 bytes,,,,,,,,SENT,pacote 12/1000
+2026-12-03T19:52:15.375-03:00,T-06,INVALIDO:payload_acima_512b,725 bytes,,,,,,,,SENT,pacote 13/1000
+2026-12-03T19:52:15.377-03:00,T-06,INVALIDO:campos_ausentes_trip,30 bytes,,,,,,,,SENT,pacote 14/1000
+2026-12-03T19:52:15.379-03:00,T-06,INVALIDO:campos_ausentes_cmd,38 bytes,,,,,,,,SENT,pacote 15/1000
+2026-12-03T19:52:15.381-03:00,T-06,INVALIDO:tipos_errados,57 bytes,,,,,,,,SENT,pacote 16/1000
+2026-12-03T19:52:15.383-03:00,T-06,INVALIDO:acao_desconhecida,111 bytes,,,,,,,,SENT,pacote 17/1000
+2026-12-03T19:52:15.385-03:00,T-06,INVALIDO:tipo_desconhecido,41 bytes,,,,,,,,SENT,pacote 18/1000
+2026-12-03T19:52:15.387-03:00,T-06,INVALIDO:trip_outra_mu,122 bytes,,,,,,,,SENT,pacote 19/1000
+2026-12-03T19:52:15.389-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 20/1000
+2026-12-03T19:52:15.449-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 50/1000
+2026-12-03T19:52:15.552-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 100/1000
+2026-12-03T19:52:15.571-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:FECHAR,2,FECHADA,false,17.2210,,,1,PASS,após 100 pacotes inválidos
+2026-12-03T19:52:15.670-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 150/1000
+2026-12-03T19:52:15.771-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 200/1000
+2026-12-03T19:52:15.788-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:ABRIR,3,ABERTA,false,14.9362,,,1,PASS,após 200 pacotes inválidos
+2026-12-03T19:52:15.888-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 250/1000
+2026-12-03T19:52:15.988-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 300/1000
+2026-12-03T19:52:16.000-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:FECHAR,4,FECHADA,false,10.0301,,,1,PASS,após 300 pacotes inválidos
+2026-12-03T19:52:16.099-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 350/1000
+2026-12-03T19:52:16.200-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 400/1000
+2026-12-03T19:52:16.208-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:ABRIR,5,ABERTA,false,6.6620,,,1,PASS,após 400 pacotes inválidos
+2026-12-03T19:52:16.307-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 450/1000
+2026-12-03T19:52:16.407-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 500/1000
+2026-12-03T19:52:16.415-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:FECHAR,6,FECHADA,false,6.0587,,,1,PASS,após 500 pacotes inválidos
+2026-12-03T19:52:16.514-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 550/1000
+2026-12-03T19:52:16.614-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 600/1000
+2026-12-03T19:52:16.624-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:ABRIR,7,ABERTA,false,8.3423,,,1,PASS,após 600 pacotes inválidos
+2026-12-03T19:52:16.723-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 650/1000
+2026-12-03T19:52:16.824-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 700/1000
+2026-12-03T19:52:16.837-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:FECHAR,8,FECHADA,false,11.5431,,,1,PASS,após 700 pacotes inválidos
+2026-12-03T19:52:16.938-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 750/1000
+2026-12-03T19:52:17.039-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 800/1000
+2026-12-03T19:52:17.063-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:ABRIR,9,ABERTA,false,22.1685,,,1,PASS,após 800 pacotes inválidos
+2026-12-03T19:52:17.162-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 850/1000
+2026-12-03T19:52:17.263-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 900/1000
+2026-12-03T19:52:17.274-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:FECHAR,10,FECHADA,false,8.9794,,,1,PASS,após 900 pacotes inválidos
+2026-12-03T19:52:17.372-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 950/1000
+2026-12-03T19:52:17.472-03:00,T-06,INVALIDO:cmd_outra_chave,109 bytes,,,,,,,,SENT,pacote 1000/1000
+2026-12-03T19:52:17.481-03:00,T-06,CHECAGEM_VALIDA_INTERCALADA,CMD_CHAVE:ABRIR,11,ABERTA,false,6.5183,,,1,PASS,após 1000 pacotes inválidos

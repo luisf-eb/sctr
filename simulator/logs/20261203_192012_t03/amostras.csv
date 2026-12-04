@@ -1,0 +1,3 @@
+timestamp_iso,ensaio,categoria,enviado,id_correlacao,estado_recebido,bloqueada_trip,rtt_udp_est_chave_ms,delta_batimento_ms,intervalo_rajada_ms,tentativas,resultado,observacao
+2026-12-03T19:20:12.056-03:00,T-03,RAJADA_TRIP_INICIO,TRIP:INICIO(x5),1,ABERTA,true,12.1661,,1.0241,,PASS,FECHADA->BLOQUEADA_TRIP (T09); pacotes_rx_janela=1
+2026-12-03T19:20:12.184-03:00,T-03,RAJADA_TRIP_INICIO,TRIP:INICIO(x5),2,ABERTA,true,36.1241,,1.0006,,PASS,ABERTA->BLOQUEADA_TRIP (T06); pacotes_rx_janela=1

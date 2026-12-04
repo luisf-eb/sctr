@@ -1,0 +1,122 @@
+{
+  "codigo": "T-08",
+  "titulo": "WCET empírico, RTA e periodicidade",
+  "veredito": "FAIL",
+  "inicio_iso": "2026-12-03T19:46:35.207-03:00",
+  "fim_iso": "2026-12-03T19:47:34.004-03:00",
+  "configuracao": {
+    "rede": {
+      "ip_destino": "192.168.100.50",
+      "usar_broadcast_tx": false,
+      "porta_tx": 5006,
+      "ip_escuta": "0.0.0.0",
+      "porta_rx": 5002
+    },
+    "dispositivo": {
+      "id_mu": "MU-01",
+      "id_chave": "CH-01",
+      "id_mu_estranho": "MU-02",
+      "id_chave_estranho": "CH-02"
+    },
+    "protocolo": {
+      "tipo_trip": "TRIP",
+      "origem_m3": "MODULO3",
+      "funcao_protecao": 50,
+      "fases_padrao": [
+        "A"
+      ],
+      "corrente_falta_a": 15.4
+    },
+    "temporizacao": {
+      "intervalo_rajada_ms": 1.0,
+      "pacotes_rajada_trip_inicio": 5,
+      "pacotes_rajada_trip_fim": 1,
+      "reenvios_m3_max": 3,
+      "intervalo_reenvio_m3_ms": 100.0,
+      "timeout_ack_ms": 250.0,
+      "limite_ack_ms": 10.0,
+      "heartbeat_nominal_ms": 1000.0,
+      "heartbeat_tolerancia_ms": 20.0
+    },
+    "ensaios": {
+      "t01_resets": 5,
+      "t01_duracao_heartbeat_s": 15.0,
+      "t02_ciclos_alternados": 20,
+      "t02_reenvios_duplicados": 10,
+      "t04_tentativas_fechar": 10,
+      "t04_tentativas_abrir": 5,
+      "t06_pacotes_invalidos": 1000,
+      "t06_intervalo_checagem_valida": 100,
+      "t06_pausa_entre_pacotes_ms": 2.0,
+      "t07_duracao_monitor_s": 60.0,
+      "t08_ciclos": 1000,
+      "t08_pausa_entre_ciclos_ms": 20.0,
+      "t08_supervisao_s": 0.0,
+      "t09_disparos": 50,
+      "t09_pausa_entre_disparos_ms": 200.0
+    },
+    "diretorio_logs": "C:\\Users\\lfeikb\\Desktop\\ufu-2026.2\\sctr\\Trabalho final\\Src\\simulator\\logs",
+    "arquivo_origem": "C:\\Users\\lfeikb\\Desktop\\ufu-2026.2\\sctr\\Trabalho final\\Src\\simulator\\config.local.json"
+  },
+  "criterios": [
+    {
+      "nome": "Ciclos completos T04 -> T09 -> T12 sem falhas",
+      "esperado": "1000/1000 ciclos (0 falhas)",
+      "observado": "990/1000 OK (10 falhas)",
+      "aprovado": false
+    }
+  ],
+  "estatisticas_ms": {
+    "RTT UDP até EST_CHAVE — CMD FECHAR (ms)": {
+      "n": 1000,
+      "minimo": 5.4691,
+      "mediana": 10.3005,
+      "p95": 22.345,
+      "maximo": 110.5973,
+      "media": 12.4353
+    },
+    "RTT UDP até EST_CHAVE — TRIP INICIO (ms)": {
+      "n": 997,
+      "minimo": 5.7655,
+      "mediana": 10.3027,
+      "p95": 21.8046,
+      "maximo": 100.5902,
+      "media": 12.6379
+    },
+    "RTT UDP até EST_CHAVE — TRIP FIM (ms)": {
+      "n": 992,
+      "minimo": 5.1729,
+      "mediana": 7.1363,
+      "p95": 17.9615,
+      "maximo": 160.5094,
+      "media": 9.2022
+    },
+    "Intervalo real entre pacotes da rajada (ms)": {
+      "n": 4000,
+      "minimo": 0.6844,
+      "mediana": 1.0,
+      "p95": 1.0007,
+      "maximo": 1.3538,
+      "media": 1.0002
+    },
+    "Delta de batimento EST_CHAVE (ms)": {
+      "n": 0,
+      "minimo": null,
+      "mediana": null,
+      "p95": null,
+      "maximo": null,
+      "media": null
+    }
+  },
+  "contadores": {
+    "ciclos_concluidos": 1000,
+    "ciclos_previstos": 1000,
+    "falhas_ciclos": 10,
+    "deltas_batimento": 0,
+    "interrompido": false
+  },
+  "observacoes": [
+    "Coletar na serial (UART0) do ESP32 os máximos de esp_timer_get_time() (T_RX, T_ATUACAO, T_SUP) para recalcular a RTA na Seção 3.5 do TR-06 v1.1."
+  ],
+  "total_amostras": 1000
+}

@@ -1,0 +1,114 @@
+{
+  "codigo": "T-02",
+  "titulo": "Manobra manual (Módulo 3) e idempotência",
+  "veredito": "FAIL",
+  "inicio_iso": "2026-12-03T19:51:58.608-03:00",
+  "fim_iso": "2026-12-03T19:52:03.595-03:00",
+  "configuracao": {
+    "rede": {
+      "ip_destino": "192.168.100.50",
+      "usar_broadcast_tx": false,
+      "porta_tx": 5006,
+      "ip_escuta": "0.0.0.0",
+      "porta_rx": 5002
+    },
+    "dispositivo": {
+      "id_mu": "MU-01",
+      "id_chave": "CH-01",
+      "id_mu_estranho": "MU-02",
+      "id_chave_estranho": "CH-02"
+    },
+    "protocolo": {
+      "tipo_trip": "TRIP",
+      "origem_m3": "MODULO3",
+      "funcao_protecao": 50,
+      "fases_padrao": [
+        "A"
+      ],
+      "corrente_falta_a": 15.4
+    },
+    "temporizacao": {
+      "intervalo_rajada_ms": 1.0,
+      "pacotes_rajada_trip_inicio": 5,
+      "pacotes_rajada_trip_fim": 1,
+      "reenvios_m3_max": 3,
+      "intervalo_reenvio_m3_ms": 100.0,
+      "timeout_ack_ms": 250.0,
+      "limite_ack_ms": 10.0,
+      "heartbeat_nominal_ms": 1000.0,
+      "heartbeat_tolerancia_ms": 20.0
+    },
+    "ensaios": {
+      "t01_resets": 5,
+      "t01_duracao_heartbeat_s": 15.0,
+      "t02_ciclos_alternados": 20,
+      "t02_reenvios_duplicados": 10,
+      "t04_tentativas_fechar": 10,
+      "t04_tentativas_abrir": 5,
+      "t06_pacotes_invalidos": 1000,
+      "t06_intervalo_checagem_valida": 100,
+      "t06_pausa_entre_pacotes_ms": 2.0,
+      "t07_duracao_monitor_s": 60.0,
+      "t08_ciclos": 1000,
+      "t08_pausa_entre_ciclos_ms": 20.0,
+      "t08_supervisao_s": 600.0,
+      "t09_disparos": 50,
+      "t09_pausa_entre_disparos_ms": 200.0
+    },
+    "diretorio_logs": "C:\\Users\\lfeikb\\Desktop\\ufu-2026.2\\sctr\\Trabalho final\\Src\\simulator\\logs",
+    "arquivo_origem": "C:\\Users\\lfeikb\\Desktop\\ufu-2026.2\\sctr\\Trabalho final\\Src\\simulator\\config.local.json"
+  },
+  "criterios": [
+    {
+      "nome": "Transições corretas em manobras alternadas (T04/T07)",
+      "esperado": "0 falhas",
+      "observado": "0 falhas em 40 comandos",
+      "aprovado": true
+    },
+    {
+      "nome": "Idempotência em reenvios do mesmo idRequisicao (T05)",
+      "esperado": "0 falhas",
+      "observado": "0 falhas em 10 reenvios",
+      "aprovado": true
+    },
+    {
+      "nome": "Pior caso de RTT UDP até EST_CHAVE (ACK)",
+      "esperado": "<= 10.0 ms",
+      "observado": "130.955 ms",
+      "aprovado": false
+    }
+  ],
+  "estatisticas_ms": {
+    "RTT UDP até EST_CHAVE — manobras (ms)": {
+      "n": 40,
+      "minimo": 5.0713,
+      "mediana": 22.0046,
+      "p95": 96.8718,
+      "maximo": 107.1665,
+      "media": 34.7669
+    },
+    "RTT UDP até EST_CHAVE — reenvios idempotentes (ms)": {
+      "n": 10,
+      "minimo": 12.4217,
+      "mediana": 50.0647,
+      "p95": 130.9547,
+      "maximo": 130.9547,
+      "media": 56.1921
+    },
+    "RTT UDP até EST_CHAVE — consolidado (ms)": {
+      "n": 50,
+      "minimo": 5.0713,
+      "mediana": 25.337,
+      "p95": 98.5859,
+      "maximo": 130.9547,
+      "media": 39.0519
+    }
+  },
+  "contadores": {
+    "manobras_enviadas": 40,
+    "reenvios_duplicados_enviados": 10,
+    "falhas_totais": 0
+  },
+  "observacoes": [],
+  "total_amostras": 50
+}
